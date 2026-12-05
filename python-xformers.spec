@@ -6,6 +6,7 @@ License:	BSD-3-Clause
 Group:		Development/Python
 URL:		https://github.com/facebookresearch/xformers
 Source0:	https://files.pythonhosted.org/packages/source/x/xformers/xformers-%{version}.tar.gz
+BuildArch:	noarch
 
 BuildSystem:	python
 BuildRequires:	pkgconfig(python)
